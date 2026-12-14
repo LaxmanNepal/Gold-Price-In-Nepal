@@ -2,18 +2,18 @@
   "rateDate": "2026-12-13",
   "goldTola": 252700,
   "gold10g": 216650,
-  "tejabiTola": 291800,
+  "tejabiTola": 0,
   "silverTola": 3205,
   "silver10g": 2748,
   "goldYesterday": 248400,
   "silverYesterday": 3135,
   "publishedAt": "2026-12-13T04:43:05.024+00:00",
-  "fetchedAt": "2026-12-13T08:36:21.258Z",
+  "fetchedAt": "2026-12-14T00:57:49.020Z",
   "status": "verified",
   "source": "FENEGOSIDA",
   "sourceUrl": "https://api.fenegosida.org/api/website/v1/Dashboard/today",
-  "tejabiStatus": "carried-forward",
+  "tejabiStatus": "verified",
   "selection": "verified-fenegosida-snapshot",
-  "generatedAt": "2026-12-13T08:36:22.451Z",
-  "text": "🪙 आजको सुनचाँदीको मूल्य\n📅 मिति: २७ मंसिर २०८३, आइतबार\n🟡 छापावाल सुन: रु. २५२,७०० प्रति तोला\n🟡 छापावाल सुन: रु. २१६,६५० प्रति १० ग्राम\n🟠 तेजाबी सुन: रु. २९१,८०० प्रति तोला (अन्तिम प्रमाणित दर)\n⚪ चाँदी: रु. ३,२०५ प्रति तोला\n⚪ चाँदी: रु. २,७४८ प्रति १० ग्राम\n📈 सुन: ▲ +४,३०० रुपैयाँ\n📈 चाँदी: ▲ +७० रुपैयाँ\n🌐 https://laxmannepal.com.np/Gold-Price-In-Nepal/"
+  "generatedAt": "2026-12-14T00:57:50.485Z",
+  "text": "🪙 आजको सुनचाँदीको मूल्य\n📅 मिति: २८ मंसिर २०८३, सोमबार\n🟡 छापावाल सुन: रु. २५२,७०० प्रति तोला\n🟡 छापावाल सुन: रु. २१६,६५० प्रति १० ग्राम\n⚪ चाँदी: रु. ३,२०५ प्रति तोला\n⚪ चाँदी: रु. २,७४८ प्रति १० ग्राम\n📈 सुन: ▲ +४,३०० रुपैयाँ\n📈 चाँदी: ▲ +७० रुपैयाँ\n🌐 https://laxmannepal.com.np/Gold-Price-In-Nepal/"
 }
