@@ -1,18 +1,23 @@
 {
-  "goldTola": 245100,
-  "gold10g": 210135,
+  "goldTola": 245600,
+  "gold10g": 210565,
   "tejabiTola": 1,
-  "silverTola": 3060,
-  "silver10g": 2623.5,
-  "goldYesterday": 248100,
-  "silverYesterday": 3150,
-  "rateDate": "2026-12-22",
-  "publishedAt": "2026-12-22T04:56:35.297+00:00",
-  "fetchedAt": "2026-12-23T02:24:48.295Z",
+  "silverTola": 3045,
+  "silver10g": 2610.5,
+  "goldYesterday": 245100,
+  "silverYesterday": 3060,
+  "rateDate": "2026-12-23",
+  "publishedAt": "2026-12-23T04:51:49.419+00:00",
+  "fetchedAt": "2026-12-23T10:08:30.152Z",
   "status": "verified",
   "source": "FENEGOSIDA",
   "sourceUrl": "https://api.fenegosida.org/api/website/v1/Dashboard/today",
   "history": [
+    {
+      "date": "2026-12-23",
+      "gold": 245600,
+      "silver": 3045
+    },
     {
       "date": "2026-12-22",
       "gold": 245100,
